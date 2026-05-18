@@ -1,5 +1,5 @@
 from fastapi import FastAPI
-from api.routes import health, temperature
+from app.api.routes import health, temperature
 
 app = FastAPI(
     title="iot-telemetry-api",
